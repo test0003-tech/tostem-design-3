@@ -15,6 +15,7 @@ export default function WePlusWindowsDoorsSeriesPage() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/05/20211112T02-0716.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

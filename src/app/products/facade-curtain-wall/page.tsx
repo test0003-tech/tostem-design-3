@@ -15,6 +15,7 @@ export default function FacadeCurtainWallPage() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/08/Facades-Curtain-Wall.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="facades"
     />
   );
 }

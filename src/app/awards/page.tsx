@@ -19,6 +19,7 @@ Certificates TOSTEM products are tested and certified by all major Global Standa
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2021/05/aama.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="about-us"
     />
   );
 }

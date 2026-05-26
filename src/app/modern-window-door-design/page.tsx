@@ -37,6 +37,7 @@ They effortlessly enhance the aesthetics of homes and offices through smooth gli
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2024/11/Aluminium-Slide-and-Fold-Doors-1.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="driving-experience"
     />
   );
 }

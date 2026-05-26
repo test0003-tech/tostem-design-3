@@ -15,6 +15,7 @@ export default function Tada2025Page() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/11/13-_20Central_20Court_20Patio_20_282_29.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="tada"
     />
   );
 }

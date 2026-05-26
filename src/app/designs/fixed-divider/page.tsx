@@ -17,6 +17,7 @@ Compatible with the entire IN16 Interior Series for seamless design integration`
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/09/Product-Option2-529X399-1.jpeg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="interior"
     />
   );
 }

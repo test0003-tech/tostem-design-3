@@ -19,6 +19,7 @@ Product Features Setting new quality benchmarks in the industry, TOSTEM Aluminum
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/08/01-1-1.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-windows"
     />
   );
 }

@@ -17,6 +17,7 @@ Wide Glass Panels & narrow sightlines for expansive views Patented TEXGUARD Coat
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/08/P42_WEPLUS_Casement_Window_Multi_Lock_01-1.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-windows"
     />
   );
 }

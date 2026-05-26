@@ -21,6 +21,7 @@ TOSTEM will always ensure that the project is completed within the time period p
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2021/05/aama.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="knowledge-experience"
     />
   );
 }

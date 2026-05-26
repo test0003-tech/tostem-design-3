@@ -37,6 +37,7 @@ What are the different types of system aluminum windows available?. System alumi
       heroImage="https://www.tostemindia.com/wp-content/uploads/2024/05/redot_img.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="knowledge-experience"
     />
   );
 }

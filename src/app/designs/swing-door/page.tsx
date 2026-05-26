@@ -17,6 +17,7 @@ Panel catch Option: Enhance functionality and minimize visual interruptions.. Un
       heroImage="https://www.tostemindia.com/wp-content/uploads/2021/06/pf-4.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="interior"
     />
   );
 }

@@ -15,6 +15,7 @@ export default function GiestaDoorsPage() {
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/01/007-rt.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="steel-entrance-doors"
     />
   );
 }

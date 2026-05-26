@@ -15,6 +15,7 @@ export default function GlassLouverPage() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/08/2018-03-09-TOSTEM-0189_01-800x700.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="airflow-system"
     />
   );
 }

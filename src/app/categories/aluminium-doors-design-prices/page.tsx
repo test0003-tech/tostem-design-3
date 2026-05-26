@@ -17,6 +17,7 @@ Product Features Setting new quality benchmarks in the housing industry, TOSTEM 
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/06/19-Atis-AW-TH-ATIS-Sliding-Door_6P3T.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

@@ -17,6 +17,7 @@ Suspension roller: Ensure a smooth and stable sliding system.. Seamless look: Sl
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/09/TOSTEM-CAT-P26-HANGING-DOOR-4P4T-DUSK-GRAY_D-1.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="interior"
     />
   );
 }

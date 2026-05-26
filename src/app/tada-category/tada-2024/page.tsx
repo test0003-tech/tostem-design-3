@@ -15,6 +15,7 @@ export default function Tada2024Page() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/06/Copy-of-4.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="tada"
     />
   );
 }

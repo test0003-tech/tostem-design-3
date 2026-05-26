@@ -37,6 +37,7 @@ GREATER STRENGTH, STRONGER CORNERS, DOES NOT BEND OR CRACK!. The TOSTEM window i
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/11/performance.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="why-tostem"
     />
   );
 }

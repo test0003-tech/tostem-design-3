@@ -15,6 +15,7 @@ export default function AluminumLouverPage() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/08/P79_WE70_Alumium_Louver_01-800x700.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="airflow-system"
     />
   );
 }

@@ -17,6 +17,7 @@ TOSTEM A Complete Housing Solution TOSTEM engages in product development, manufa
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/10/ths-thumb2.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="why-tostem"
     />
   );
 }

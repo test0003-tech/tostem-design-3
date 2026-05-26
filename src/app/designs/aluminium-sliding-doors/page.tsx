@@ -17,6 +17,7 @@ As the leader in the window and door industry, TOSTEM India brings the essence o
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/06/19-Atis-AW-TH-ATIS-Sliding-Door_6P3T.png"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

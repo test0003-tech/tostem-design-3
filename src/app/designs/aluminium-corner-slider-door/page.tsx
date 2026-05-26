@@ -17,6 +17,7 @@ Product Features TOSTEM Aluminum Corner Slider Doors defines new quality benchma
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2021/06/gallery-door-d.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

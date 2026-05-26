@@ -15,6 +15,7 @@ export default function AluminiumBiFoldingDoorsPage() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/01/88-Hillside-28-1-260X286-copy.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

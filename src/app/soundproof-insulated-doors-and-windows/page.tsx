@@ -17,6 +17,7 @@ Get your hands on our aluminium soundproof door and window designs for home and 
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2021/05/gallery-door-b.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="why-tostem"
     />
   );
 }

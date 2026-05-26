@@ -15,6 +15,7 @@ export default function Tada2023Page() {
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/06/TADA-Banner.jpeg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="tada"
     />
   );
 }

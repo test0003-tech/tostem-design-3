@@ -19,6 +19,7 @@ Architects need windows… 28 April 2026 | Miscellaneous read more 1 2 3 … 21 
       heroImage="https://www.tostemindia.com/wp-content/uploads/2026/05/Glass-Partition-is-Perfect-for-Your-Bathroom-1.webp"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="knowledge-experience"
     />
   );
 }

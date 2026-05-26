@@ -19,6 +19,7 @@ High Scratch resistance Dust resistance Why Tostem Total Housing Solutions Japan
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2020/11/aluminium.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="why-tostem"
     />
   );
 }

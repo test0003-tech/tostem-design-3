@@ -23,6 +23,7 @@ With our deep understanding of site conditions, we have changed the whole window
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2021/05/aama.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="knowledge-experience"
     />
   );
 }

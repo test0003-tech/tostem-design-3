@@ -17,6 +17,7 @@ Patented TEXGUARD Coating for long-lasting lustre Wide Glass Panels & Narrow Sig
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2024/12/Daraya-12-lowres-260x286-1.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

@@ -17,6 +17,7 @@ Crafted with precision using high-grade Japanese innovation, TOSTEM's aluminium 
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/01/Baan-Pattarin-18-260X286-copy.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-doors"
     />
   );
 }

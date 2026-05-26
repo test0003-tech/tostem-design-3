@@ -15,6 +15,7 @@ export default function AluminiumInteriorDoorPage() {
       heroImage="https://www.tostemindia.com/wp-content/uploads/2025/07/sgs.webp"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="interior"
     />
   );
 }

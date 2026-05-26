@@ -17,6 +17,7 @@ Patented TEXGUARD Coating for long-lasting lustre Wide Glass Panels & Narrow Sig
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/01/Nirvana-Beyond-03-lowres-copy.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="aluminium-windows"
     />
   );
 }

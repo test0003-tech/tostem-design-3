@@ -17,6 +17,7 @@ The panels of these steel entrance doors are made up of wrapped panels with insu
       heroImage="https://cdn-ildpppi.nitrocdn.com/xjROyyheOXReIMzlTkTVBhxlcelzUnWY/assets/images/optimized/rev-c76f7e6/www.tostemindia.com/wp-content/uploads/2025/06/steel-entrance-doors.jpg"
       fallbackContent={fallbackContent}
       fallbackImages={fallbackImages}
+      section="steel-entrance-doors"
     />
   );
 }
