@@ -1,8 +1,7 @@
 'use client';
 
-import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { ChevronRight, Loader2 } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import SectionSidebar from './SectionSidebar';
 
 interface BreadcrumbItem {
@@ -29,30 +28,8 @@ export default function DynamicPage({
   fallbackImages = [],
   section,
 }: DynamicPageProps) {
-  const [pageContent, setPageContent] = useState<string>('');
-  const [pageImages, setPageImages] = useState<string[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    async function fetchContent() {
-      try {
-        const res = await fetch(`/api/page-content?slug=${encodeURIComponent(slug)}`);
-        if (res.ok) {
-          const data = await res.json();
-          if (data.text) setPageContent(data.text);
-          if (data.images) setPageImages(data.images);
-        }
-      } catch {
-        // Use fallback
-      } finally {
-        setLoading(false);
-      }
-    }
-    fetchContent();
-  }, [slug]);
-
-  const content = pageContent || fallbackContent || '';
-  const images = pageImages.length > 0 ? pageImages : fallbackImages;
+  const content = fallbackContent || '';
+  const images = fallbackImages;
 
   // Split content into paragraphs - support both \n\n and sentence-based splitting
   const paragraphs = content
@@ -120,33 +97,26 @@ export default function DynamicPage({
           <div className="lg:col-span-2">
             {!heroImage && <h1 className="text-3xl md:text-4xl font-bold text-[#1a1a2e] mb-8">{title}</h1>}
 
-            {loading ? (
-              <div className="flex items-center justify-center py-20">
-                <Loader2 className="w-8 h-8 animate-spin text-[#c41230]" />
-                <span className="ml-3 text-gray-500">Loading content...</span>
-              </div>
-            ) : (
-              <div className="prose max-w-none">
-                {paragraphs.map((para, idx) => (
-                  <p key={idx} className="text-gray-600 leading-relaxed mb-4">{para}</p>
-                ))}
+            <div className="prose max-w-none">
+              {paragraphs.map((para, idx) => (
+                <p key={idx} className="text-gray-600 leading-relaxed mb-4">{para}</p>
+              ))}
 
-                {/* Images Grid */}
-                {images.length > 0 && (
-                  <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-8">
-                    {images.slice(0, 9).map((img, idx) => (
-                      <div key={idx} className="aspect-[4/3] overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow group">
-                        <img
-                          src={img}
-                          alt={`${title} - Image ${idx + 1}`}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        />
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            )}
+              {/* Images Grid */}
+              {images.length > 0 && (
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-8">
+                  {images.slice(0, 9).map((img, idx) => (
+                    <div key={idx} className="aspect-[4/3] overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow group">
+                      <img
+                        src={img}
+                        alt={`${title} - Image ${idx + 1}`}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
           </div>
 
           {/* Sidebar - Section Navigation + Enquire/Contact/Brochure */}
